@@ -1,0 +1,11 @@
+{
+  "batchId": "batch_01k4ac0gztfr789j0kw2dzcg1r",
+  "fileId": "file_01k4ac0gkzf4psxq08cnn80ep5",
+  "targetLanguage": "fr",
+  "sourceLanguage": "en",
+  "totalKeys": 5,
+  "namespaces": [
+    "settings"
+  ],
+  "createdAt": "2025-09-04T12:42:39.835Z"
+}

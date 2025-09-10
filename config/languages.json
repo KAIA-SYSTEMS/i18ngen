@@ -1,0 +1,86 @@
+{
+  "supportedLanguages": {
+    "en": {
+      "name": "English",
+      "nativeName": "English",
+      "direction": "ltr"
+    },
+    "pt-BR": {
+      "name": "Portuguese (Brazil)",
+      "nativeName": "Português (Brasil)",
+      "direction": "ltr"
+    },
+    "es": {
+      "name": "Spanish",
+      "nativeName": "Español",
+      "direction": "ltr"
+    },
+    "fr": {
+      "name": "French",
+      "nativeName": "Français",
+      "direction": "ltr"
+    },
+    "de": {
+      "name": "German",
+      "nativeName": "Deutsch",
+      "direction": "ltr"
+    },
+    "it": {
+      "name": "Italian",
+      "nativeName": "Italiano",
+      "direction": "ltr"
+    },
+    "ja": {
+      "name": "Japanese",
+      "nativeName": "日本語",
+      "direction": "ltr"
+    },
+    "ko": {
+      "name": "Korean",
+      "nativeName": "한국어",
+      "direction": "ltr"
+    },
+    "zh-CN": {
+      "name": "Chinese (Simplified)",
+      "nativeName": "中文（简体）",
+      "direction": "ltr"
+    },
+    "zh-TW": {
+      "name": "Chinese (Traditional)",
+      "nativeName": "中文（繁體）",
+      "direction": "ltr"
+    },
+    "ar": {
+      "name": "Arabic",
+      "nativeName": "العربية",
+      "direction": "rtl"
+    },
+    "ru": {
+      "name": "Russian",
+      "nativeName": "Русский",
+      "direction": "ltr"
+    },
+    "hi": {
+      "name": "Hindi",
+      "nativeName": "हिन्दी",
+      "direction": "ltr"
+    }
+  },
+  "contextTypes": {
+    "ui_button": "UI button or clickable element",
+    "ui_label": "UI label or form field label",
+    "ui_placeholder": "Input placeholder text",
+    "error_message": "Error or warning message",
+    "success_message": "Success or confirmation message",
+    "navigation": "Navigation menu or link text",
+    "tooltip": "Tooltip or help text",
+    "dialog": "Dialog or modal content",
+    "notification": "Notification or alert text",
+    "content": "General content or description",
+    "action": "Action or verb",
+    "title": "Title or heading",
+    "time": "Time or date related text",
+    "status": "Status indicator",
+    "accessibility": "Accessibility or screen reader text"
+  }
+}

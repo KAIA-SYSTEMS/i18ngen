@@ -1,0 +1,17 @@
+{
+  "batchId": "batch_01k4acvqcjfmkt7pjx319f536g",
+  "fileId": "file_01k4acvq2ffmksyt7f69a7276k",
+  "targetLanguage": "es",
+  "sourceLanguage": "en",
+  "totalKeys": 912,
+  "namespaces": [
+    "settings",
+    "projects",
+    "infohub",
+    "files",
+    "common",
+    "chat",
+    "auth"
+  ],
+  "createdAt": "2025-09-04T12:57:31.147Z"
+}

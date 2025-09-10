@@ -1,0 +1,75 @@
+{
+  "name": "@yourname/i18ngen",
+  "version": "1.0.0",
+  "description": "Intelligent translation generation using Groq Batch API - extract i18n keys and generate translations automatically",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "i18ngen": "./dist/cli.js"
+  },
+  "files": [
+    "dist/**/*",
+    "config/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./cli": {
+      "import": "./dist/cli.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "start": "node dist/cli.js",
+    "i18ngen": "tsx src/cli.ts",
+    "prepublishOnly": "npm run build",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "i18n",
+    "internationalization",
+    "translation",
+    "groq",
+    "ai",
+    "batch-api",
+    "localization",
+    "typescript",
+    "cli"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/i18ngen.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/i18ngen/issues"
+  },
+  "homepage": "https://github.com/yourusername/i18ngen#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.0.0",
+    "dotenv": "^17.2.2",
+    "glob": "^10.3.10",
+    "groq-sdk": "^0.31.0",
+    "lodash": "^4.17.21",
+    "ora": "^8.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/lodash": "^4.14.202",
+    "tsx": "^4.6.2",
+    "typescript": "^5.3.0"
+  },
+  "peerDependencies": {},
+  "preferGlobal": true
+}
