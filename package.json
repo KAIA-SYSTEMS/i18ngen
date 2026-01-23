@@ -61,7 +61,7 @@
     "dotenv": "^17.2.2",
     "glob": "^10.3.10",
     "groq-sdk": "^0.31.0",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "ora": "^8.0.1"
   },
   "devDependencies": {
